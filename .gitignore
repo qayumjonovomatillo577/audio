@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+local-api/.env
+telegram-bot-api
+*.log
+.DS_Store
